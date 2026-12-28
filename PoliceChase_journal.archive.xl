@@ -1,0 +1,7 @@
+journal:
+  - mod\policechase\journal\shards.journal
+
+localization:
+  onscreens:
+    en-us: mod\policechase\journal\pc_notes.json
+    ru-ru: mod\policechase\journal\pc_notes.json

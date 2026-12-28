@@ -1,0 +1,6 @@
+Enemy Aggro Improvements (Nexus Mods 19351) v0.1a
+Author: Andrzej Kwiatkowski (former CDPR gameplay designer)
+Files: GunshotReactions.reds, reaction_to_gunshots/*.tweak
+Included with permission of the mod's distribution terms; all credit to the author.
+Requires: redscript + TweakXL (+ Phantom Liberty for full effect).
+Without those tools these files are inert. Delete this r6 folder to remove.

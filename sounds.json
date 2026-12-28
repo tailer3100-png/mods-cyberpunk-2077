@@ -1,0 +1,46 @@
+{
+  "sounds": [
+    {
+      "name": "policechase_ncpd_1",
+      "type": "axl_voice_2d",
+      "file": "NCPD-1.wav",
+      "gain": 1.0,
+      "fadeOut": 0.4
+    },
+    {
+      "name": "policechase_ncpd_2",
+      "type": "axl_voice_2d",
+      "file": "NCPD-2.wav",
+      "gain": 1.0,
+      "fadeOut": 0.4
+    },
+    {
+      "name": "policechase_ncpd_3",
+      "type": "axl_voice_2d",
+      "file": "NCPD-3.wav",
+      "gain": 1.0,
+      "fadeOut": 0.4
+    },
+    {
+      "name": "policechase_ncpd_1_3d",
+      "type": "mod_sfx_street",
+      "file": "NCPD-1.wav",
+      "gain": 1.0,
+      "fadeOut": 0.4
+    },
+    {
+      "name": "policechase_ncpd_2_3d",
+      "type": "mod_sfx_street",
+      "file": "NCPD-2.wav",
+      "gain": 1.0,
+      "fadeOut": 0.4
+    },
+    {
+      "name": "policechase_ncpd_3_3d",
+      "type": "mod_sfx_street",
+      "file": "NCPD-3.wav",
+      "gain": 1.0,
+      "fadeOut": 0.4
+    }
+  ]
+}
